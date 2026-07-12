@@ -1,0 +1,128 @@
+# Arabic translations for the Verbosity Plus NVDA add-on.
+# Copyright (C) 2026 Islam Benmebarek
+# This file is distributed under the same license as the verbosityPlus package.
+msgid ""
+msgstr ""
+"Project-Id-Version: verbosityPlus 2.0.0\n"
+"Report-Msgid-Bugs-To: islam.benmebarek.dz@gmail.com\n"
+"POT-Creation-Date: 2026-07-12 19:00+0100\n"
+"PO-Revision-Date: 2026-07-12 19:00+0100\n"
+"Last-Translator: Islam Benmebarek\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Translators: An element announcement style.
+msgid "Speak"
+msgstr "نطق"
+
+#. Translators: An element announcement style.
+msgid "Speak with altered pitch"
+msgstr "نطق بطبقة صوت مغايرة"
+
+#. Translators: An element announcement style.
+msgid "Short tone"
+msgstr "صوت قصير"
+
+#. Translators: An element announcement style.
+msgid "No announcement"
+msgstr "بدون إعلان"
+
+#. Translators: Label of an element style chooser in the settings panel.
+msgid "Links:"
+msgstr "الروابط:"
+
+#. Translators: Label of an element style chooser in the settings panel.
+msgid "Headings:"
+msgstr "العناوين:"
+
+#. Translators: Label of an element style chooser in the settings panel.
+msgid "Landmarks and regions:"
+msgstr "المعالم والمناطق:"
+
+#. Translators: Label of an element style chooser in the settings panel.
+msgid "Lists and list items:"
+msgstr "القوائم وعناصرها:"
+
+#. Translators: Label of an element style chooser in the settings panel.
+msgid "Tables:"
+msgstr "الجداول:"
+
+#. Translators: Label of an element style chooser in the settings panel.
+msgid "Block quotes:"
+msgstr "الاقتباسات:"
+
+#. Translators: Label of an element style chooser in the settings panel.
+msgid "Graphics:"
+msgstr "الصور والرسوم:"
+
+#. Translators: Label of an element style chooser in the settings panel.
+msgid "Form fields (buttons, edit fields...):"
+msgstr "حقول النماذج (أزرار، تحرير...):"
+
+#. Translators: Title of the add-on's category in NVDA settings.
+#. Translators: Name of the add-on's category in the input gestures dialog.
+msgid "Verbosity Plus"
+msgstr "الإسهاب المتقدم"
+
+#. Translators: Note shown at the top of the settings panel.
+msgid "These settings apply to web browsing only; Word documents and the like are unaffected."
+msgstr "تنطبق هذه الإعدادات على تصفح الويب فقط، ولا تؤثر على مستندات Word وأشباهها."
+
+#. Translators: Label of a checkbox in the settings panel.
+msgid "Speak content first, then element type (like VoiceOver)"
+msgstr "نطق المحتوى أولاً ثم نوع العنصر (مثل VoiceOver)"
+
+#. Translators: Label of a checkbox in the settings panel.
+msgid "Announce \"clickable\""
+msgstr "الإعلان عن \"قابل للنقر\""
+
+#. Translators: Label of a checkbox in the settings panel.
+msgid "Speak heading level number"
+msgstr "نطق رقم مستوى العنوان"
+
+#. Translators: Description of a command in the input gestures dialog.
+msgid "Toggle between default speech order and content-first"
+msgstr "تبديل ترتيب النطق بين الوضع الافتراضي ووضع المحتوى أولاً"
+
+#. Translators: Announced when switching speech order modes.
+msgid "Content first"
+msgstr "المحتوى أولاً"
+
+#. Translators: Announced when switching speech order modes.
+msgid "Default order"
+msgstr "الترتيب الافتراضي"
+
+#. Translators: Description of a command in the input gestures dialog.
+msgid "Toggle the \"clickable\" announcement"
+msgstr "تبديل الإعلان عن \"قابل للنقر\""
+
+#. Translators: Announced when toggling the clickable announcement.
+msgid "Clickable announcement on"
+msgstr "الإعلان عن قابل للنقر مفعّل"
+
+#. Translators: Announced when toggling the clickable announcement.
+msgid "Clickable announcement off"
+msgstr "الإعلان عن قابل للنقر معطّل"
+
+#. Translators: Description of a command in the input gestures dialog.
+msgid "Toggle speaking of heading level number"
+msgstr "تبديل نطق رقم مستوى العنوان"
+
+#. Translators: Announced when toggling heading level numbers.
+msgid "Heading level on"
+msgstr "رقم المستوى مفعّل"
+
+#. Translators: Announced when toggling heading level numbers.
+msgid "Heading level off"
+msgstr "رقم المستوى معطّل"
+
+#. Translators: Description of a command in the input gestures dialog.
+msgid "Cycle landmark announcement styles (speak, altered pitch, tone, none)"
+msgstr "التنقل بين أنماط الإعلان عن المعالم (نطق، طبقة مغايرة، صوت، بدون)"
+
+#. Translators: Announced when cycling landmark styles; {style} is the new style name.
+msgid "Landmarks: {style}"
+msgstr "المعالم: {style}"
